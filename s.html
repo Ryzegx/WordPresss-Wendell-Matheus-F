@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Carros Esportivos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Playfair Display', serif;
+        background: #fff;
+        color: #000;
+    }
+    header {
+        width: 100%;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #ccc;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+    }
+    header nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #000;
+    }
+    .section {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding: 100px 120px;
+        box-sizing: border-box;
+    }
+    .section h1 {
+        font-size: 50px;
+        margin: 0 0 20px 0;
+        max-width: 450px;
+    }
+    .section p {
+        font-family: 'Inter', sans-serif;
+        max-width: 450px;
+        line-height: 1.6;
+        font-size: 14px;
+    }
+    .button {
+        padding: 10px 25px;
+        border: 1px solid #000;
+        background: transparent;
+        margin-top: 20px;
+        cursor: pointer;
+        font-family: 'Inter', sans-serif;
+    }
+    .section img {
+        width: 520px;
+        object-fit: cover;
+    }
+
+    /* SOBRE */
+    .sobre {
+        flex-direction: column;
+        text-align: left;
+        padding: 100px 200px;
+    }
+    .sobre h1 {
+        font-size: 45px;
+    }
+    .sobre-text {
+        display: flex;
+        justify-content: space-between;
+        gap: 70px;
+        margin-top: 20px;
+        font-family: 'Inter', sans-serif;
+        line-height: 1.7;
+    }
+    /* CONTATO */
+    .contato-bloco {
+        background: #a00;
+        color: #fff;
+        padding: 80px 180px;
+        display: flex;
+        justify-content: space-between;
+    }
+    form input, form textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: none;
+        outline: none;
+    }
+    form button {
+        padding: 10px 25px;
+        border: none;
+        cursor: pointer;
+    }
+    footer {
+        text-align: center;
+        font-family: 'Inter', sans-serif;
+        padding: 40px 0;
+        font-size: 13px;
+    }
+</style>
+</head>
+<body>
+<header>
+    <div>Carros Esportivos</div>
+    <nav>
+        <a href="#inicio">Inicial</a>
+        <a href="#contato">Contato</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#comparativo">Comparativo</a>
+        <a href="#top">Top 5 Carros</a>
+        <a href="#blog">Blog</a>
+    </nav>
+</header>
+
+<!-- INÍCIO -->
+<section class="section" id="inicio">
+    <div>
+        <h1>Descubra os carros que dominam as pistas</h1>
+        <p>Explore novidades, análises e comparativos dos modelos mais desejados do mercado de carros esportivos, focando em inovação e tecnologia.</p>
+        <button class="button">Ver Mais</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1619983081593-8aea0d536188" />
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+    <h1>Carros Esportivos: Paixão, Tecnologia e Inovação</h1>
+    <div class="sobre-text">
+        <p>Nosso site é referência em carros esportivos, trazendo as últimas novidades, análises detalhadas e comparativos dos modelos mais desejados do mercado...</p>
+        <p>Exploramos avanços tecnológicos que impulsionam o desenvolvimento desses veículos...</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1603386329225-868f9a26e40e" style="width:100%; margin-top:40px;" />
+</section>
+
+<!-- COMPARATIVO -->
+<section class="section" id="comparativo">
+    <div>
+        <h3>Principais modelos de carros esportivos</h3>
+        <h1>Compare os veículos mais desejados do mercado</h1>
+        <p>Explore análises detalhadas, novidades e recursos tecnológicos...</p>
+        <button class="button">Veja+</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023" />
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato" style="background:#fff;">
+    <div>
+        <h1>Contate-nos<br>para dúvidas e<br>parcerias</h1>
+        <p>Tem interesse em novidades sobre carros esportivos...</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1584999733925-35905d39a3f5" />
+</section>
+
+<div class="contato-bloco">
+    <div style="width:45%;">
+        <h1>Contato</h1>
+        <p>Entre em contato para dúvidas, sugestões ou propostas...</p>
+        <form>
+            <input type="text" placeholder="Nome" />
+            <input type="email" placeholder="Email" />
+            <textarea rows="6" placeholder="Mensagem"></textarea>
+            <button>Enviar</button>
+        </form>
+    </div>
+    <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023" style="width:40%;" />
+</div>
+
+<footer>Projetado com WordPress — Carros Esportivos</footer>
+</body>
+</html>
